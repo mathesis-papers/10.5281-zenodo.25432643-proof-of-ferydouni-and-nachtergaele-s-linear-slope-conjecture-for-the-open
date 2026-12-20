@@ -1,0 +1,69 @@
+{
+  "files": {
+    "pdf": {
+      "bytes": 84983,
+      "matches_public": true,
+      "path": "paper.pdf",
+      "public_sha256": "3522f9b17ccbc343fe5ffdd591f804125c04779b9f3bd22052ba958c65e90375",
+      "sha256": "3522f9b17ccbc343fe5ffdd591f804125c04779b9f3bd22052ba958c65e90375"
+    },
+    "source": {
+      "bytes": 7479,
+      "matches_public": true,
+      "path": "source.archive",
+      "public_sha256": "d86c4e19a7767144d274ef57f3f64ed2826bdc85f1df13965427bc26b08fcfef",
+      "sha256": "d86c4e19a7767144d274ef57f3f64ed2826bdc85f1df13965427bc26b08fcfef"
+    }
+  },
+  "source_identity": "Mathesis public projection",
+  "work": {
+    "abstract_text": "We prove the conjecture of Ferydouni and Nachtergaele (arXiv:2609.38074v1, §6.2.1, p. 33, after (6.10)) on linear growth of both slope magnitudes for the open spin-one chain by comparing the first excited space with a shorter ground space. The right and left slopes are −aL + O(1) and aL + O(1), with 2/3 ≤ a < 1. We bound the remainder by controlling the cost of joining two ground states. For every spin s ≥ 1 the leading coefficient defines a norm on the perturbations supported on pair spins 1 through 2s−1.",
+    "authors": [
+      {
+        "affiliation": "ChronoAI Pte Ltd, Singapore",
+        "name": "Haobo Ma"
+      },
+      {
+        "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+        "name": "Wenlin Zhang"
+      }
+    ],
+    "concept_doi": null,
+    "current_version": 1,
+    "doi": null,
+    "kind": "note",
+    "lean_source": {
+      "revision": "91d58bace206b1202c2ae5086b5218316b15a6b5",
+      "url": "https://github.com/the-omega-institute/trureturing/blob/91d58bace206b1202c2ae5086b5218316b15a6b5/D5/S3/Quantum/SpinChains/FerydouniNachtergaeleLinearSlopes.lean"
+    },
+    "license": "CC-BY-4.0",
+    "msc": [],
+    "pdf": {
+      "bytes": 84983,
+      "sha256": "3522f9b17ccbc343fe5ffdd591f804125c04779b9f3bd22052ba958c65e90375",
+      "url": "/api/v1/collected-papers/ferydouni-nachtergaele-2026-open-spin-one-linear-slopes/files/pdf?version=1"
+    },
+    "previous_version": null,
+    "publication": "public",
+    "published_on": "2026-12-19T23:49:09.081503234Z",
+    "record": "ferydouni-nachtergaele-2026-open-spin-one-linear-slopes",
+    "repository_name": "10.5281-zenodo.25432643-proof-of-ferydouni-and-nachtergaele-s-linear-slope-conjecture-for-the-open",
+    "source": {
+      "bytes": 7479,
+      "sha256": "d86c4e19a7767144d274ef57f3f64ed2826bdc85f1df13965427bc26b08fcfef",
+      "url": "/api/v1/collected-papers/ferydouni-nachtergaele-2026-open-spin-one-linear-slopes/files/source?version=1"
+    },
+    "title": "Proof of Ferydouni and Nachtergaele's linear slope conjecture for the open spin-one chain",
+    "versions": [
+      {
+        "changelog": null,
+        "previous_version": null,
+        "published_on": "2026-12-19T23:49:09.081503234Z",
+        "revision": "1",
+        "version": 1,
+        "version_label": null
+      }
+    ],
+    "work": "ferydouni-nachtergaele-2026-open-spin-one-linear-slopes"
+  }
+}

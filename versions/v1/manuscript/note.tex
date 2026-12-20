@@ -1,0 +1,390 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,array}
+\usepackage[margin=1in]{geometry}
+\usepackage[colorlinks=true,allcolors=blue]{hyperref}
+\usepackage{xurl}
+\hypersetup{pdftitle={Proof of Ferydouni and Nachtergaele's linear slope conjecture for the open spin-one chain},pdfauthor={Haobo Ma; Wenlin Zhang},pdfsubject={Singlet spin chains; CC BY 4.0}}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\title{Proof of Ferydouni and Nachtergaele's linear slope conjecture for the open spin-one chain}
+\author{Haobo Ma\\\small ChronoAI Pte Ltd, Singapore
+\and Wenlin Zhang\\\small National University of Singapore\\\small ChronoAI Pte Ltd, Singapore}
+\date{19 December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We prove the conjecture of Ferydouni and Nachtergaele
+(arXiv:2609.38074v1, \S6.2.1, p.~33, after (6.10))
+on linear growth of both slope magnitudes for the open spin-one chain
+by comparing the first excited space with a shorter ground space.
+The right and left slopes are $-aL+O(1)$ and $aL+O(1)$, with
+$2/3\le a<1$. We bound the remainder by controlling the cost of
+joining two ground states. For every spin $s\ge1$ the leading
+coefficient defines a norm on the perturbations supported on pair
+spins $1,\ldots,2s-1$.
+\end{abstract}
+
+\section{The tracked spacing}
+
+How fast do the two levels on either side of the singlet gap approach
+each other? Ferydouni and Nachtergaele write in
+\cite[\S6.2.1, p.~33, above Table~2]{FN},
+\lq\lq We conjecture the magnitude of $\mu_1^\pm(L)$ grows linearly in $L$.''
+We identify the common rate as the limiting spread per site of the
+perturbation on the ground space.
+
+Fix $s=1,3/2,2,\ldots$ and $d=2s+1$. On $(\mathbb C^d)^{\otimes L}$
+write $P_i^{(j)}$ for the projection onto total spin $j$ at sites $i,i+1$.
+With magnetic basis $|m\rangle$, $-s\le m\le s$, the singlet projection
+is onto the unit vector
+\[
+ \omega=d^{-1/2}\sum_{m=-s}^s(-1)^{s-m}|m,-m\rangle
+ \qquad\text{\cite[(2.2)--(2.5), p.~4]{FN}}.
+\]
+For real $c=(c_1,\ldots,c_{2s-1})$ and $L\ge2$ consider the open chain
+\begin{equation}\label{ham}
+ H_L-\varepsilon T_L,\qquad H_L=\sum_{i=1}^{L-1}P_i^{(0)},\qquad
+ T_L=\sum_{i=1}^{L-1}B_i,\qquad B_i=\sum_{j=1}^{2s-1}c_jP_i^{(j)} .
+\end{equation}
+Write $b=\max_j|c_j|=\|B_i\|$. At $s=1$, $c_1=1$ gives
+\cite[(6.9), p.~32]{FN}.
+Let $G_L=\ker H_L$ and $D_L=\dim G_L$. List the eigenvalues of
+\eqref{ham} in increasing order with multiplicity, starting at one.
+With $\lambda_k$ denoting the $k$th entry, set
+\[
+ \zeta_s(\varepsilon,L)=\lambda_{D_L+1}-\lambda_{D_L},\qquad
+ \mu_s^\pm(L)=\lim_{\varepsilon\to0^\pm}
+ \frac{\zeta_s(\varepsilon,L)-\zeta_s(0,L)}{\varepsilon}.
+\]
+The fully polarized vector belongs to $G_L$, and a singlet on the
+first bond has positive energy. Thus $0<D_L<d^L$.
+
+
+\begin{theorem}\label{main}
+Both slopes exist for each $L\ge2$. There is a norm $a_s$ on
+$\mathbb R^{2s-1}$ such that
+\[
+ \max\{|\mu_s^+(L)+La_s(c)|,|\mu_s^-(L)-La_s(c)|\}\le 55b .
+\]
+For $s=1$ one has $2/3\le a_1(1)<1$.
+\end{theorem}
+
+\section{Which eigenvalues determine the slopes?}
+
+Let $E_L$ be the first excited eigenspace of $H_L$. Compressing an
+operator to a subspace means restricting its quadratic form to that
+subspace. Denote the least and greatest eigenvalues of the compression
+of $T_L$ to $G_L$ by $m_L,M_L$, and those on $E_L$ by $m'_L,M'_L$.
+The two slopes are
+\begin{equation}\label{ends}
+ \mu_s^+(L)=m_L-M'_L,\qquad \mu_s^-(L)=M_L-m'_L .
+\end{equation}
+
+Indeed, for any eigenvalue $h$ of $H_L$ of multiplicity $r$, the $r$
+ordered eigenvalues of $H_L+tV$ issuing from $h$ have first-order
+coefficients for $t\downarrow0$ given in increasing order by the
+compression of the Hermitian $V$ to that eigenspace. To see this,
+the min--max principle bounds all the difference quotients by
+$\|V\|$ in absolute value. Along any sequence $t\downarrow0$ take a
+subsequence on which these quotients and corresponding orthonormal
+eigenvectors converge. Their limiting vectors form a basis of the
+$h$-eigenspace. Projecting the eigenvalue equations onto this space,
+subtracting $h$ times the projections and dividing by $t$ shows that
+the limiting vectors diagonalize the compression with the limiting
+quotients as eigenvalues. Ordering fixes the list on every subsequence.
+
+For $\varepsilon=t>0$ the first excited cluster starts with coefficient
+$-M'_L$ and the ground cluster ends with $-m_L$. For $\varepsilon=-t$
+the corresponding coefficients in $t$ are $m'_L$ and $M_L$.
+Division by $-t$ gives the second sign in \eqref{ends}.
+At $L=2$ the excited space is the singlet line, so $m'_2=M'_2=0$.
+
+\section{Inserting a singlet}
+
+Aufgebauer and Kl\"umper construct the one-singlet sector from vectors
+on two fewer sites \cite[\S3.2, pp.~8--9, (37)--(41)]{AK}.
+We use this construction to transport the perturbation. Only bonds
+near the inserted singlet contribute to the error.
+
+Put $n=L-2$, using $G_0=\mathbb C$, $G_1=\mathbb C^d$ and zero
+Hamiltonians and perturbations for lengths zero and one. Let $C_i$
+insert $\omega$ at positions $i,i+1$, preserving the order of all other
+sites. Its adjoint contracts those two sites with $\omega$. Hence
+$P_i^{(0)}=C_iC_i^*$ and $G_L=\bigcap_i\ker C_i^*$ by positivity.
+Write $\sigma=(-1)^{2s}$. The two overlapping contractions give
+$C_i^*C_{i+1}=(\sigma/d)I$, since on a free spin $m$ the signs
+multiply to $(-1)^{s-m}(-1)^{s+m}$. For $|i-j|\ge2$,
+$C_i^*C_j$ vanishes on $G_n$, since it contracts an original bond.
+
+Let $K$ be the $(L-1)$-square tridiagonal matrix with diagonal $1$
+and adjacent entries $\sigma/d$. Its lowest eigenvalue and a real unit
+eigenvector are
+\[
+ \gamma=1-\frac2d\cos\frac{\pi}{L},\qquad
+ w_i=\sqrt{2/L}\,(-\sigma)^{i-1}\sin\frac{\pi i}{L}.
+\]
+Indeed, the sine recurrence with zero endpoints gives all $L-1$
+distinct eigenvalues by replacing $\pi$ with $k\pi$, $1\le k<L$.
+This is the single-arc calculation of \cite[(4.1)--(4.3), p.~18]{FN}.
+We give the equality argument for the gap \cite[Cor.~2.4, p.~8]{FN}
+because we will need the whole eigenspace.
+
+\begin{lemma}\label{insert}
+The map $U=\gamma^{-1/2}\sum_i w_i C_i$ restricts to a unitary
+map from $G_n$ onto $E_L$. Writing $Q_n$ for the projection onto
+$G_n$, one has on $G_n$
+\begin{equation}\label{norm}
+ \big\|U^*T_LU-Q_n T_n|_{G_n}\big\|\le 15b/\gamma\le45b ,
+\end{equation}
+where the adjoint is taken for the restricted map.
+\end{lemma}
+
+\begin{proof}
+For $v\in G_n$ the contraction identities give
+$C_i^*Uv=\sqrt\gamma\,w_i v$. Summing against $w_i$ gives isometry,
+and summing after applying $C_i$ gives $H_LUv=\gamma Uv$.
+
+For arbitrary $x$ put $v_i=C_i^*x$ and $\mathbf v=(v_i)_i$.
+Expanding $\|\sum_i P_i^{(0)}x\|^2$ and using commutativity on
+disjoint bonds gives
+\[
+ \|H_Lx\|^2=\langle\mathbf v,(K\otimes I)\mathbf v\rangle
+  +2\sum_{i+1<j}\|P_i^{(0)}P_j^{(0)}x\|^2
+ \ \ge\ \gamma\langle x,H_Lx\rangle .
+\]
+Thus $\gamma$ is the smallest positive eigenvalue. For $x\in E_L$
+equality forces $v_i=w_i v$ for a common vector $v$, and all disjoint
+products vanish. In particular, contracting the last bond leaves a
+vector killed by all singlet projections on sites $1,\ldots,n$.
+Since $w_{L-1}\ne0$, this puts $v$ in $G_n$. Now
+$\gamma x=\sum_i C_i v_i=\sqrt\gamma\,Uv$, proving surjectivity.
+
+To compare perturbations, set $R_j=T_L C_j-C_j T_n$ on the full
+$n$-site space. Bonds strictly to either side of the insertion cancel.
+On the inserted pair $B_j$ kills the singlet. What remains is
+\[
+ R_j=(B_{j-1}+B_{j+1})C_j-C_j B_{j-1}^{[n]},
+\]
+where the superscript denotes the shorter chain and missing bonds
+are zero. The subtracted bond is the one split by insertion.
+Thus $\|R_j\|\le3b$. For $|i-j|\ge3$ the contraction $C_i^*$ misses
+both neighboring bonds and contracts an original bond disjoint from
+the split bond. Moving this contraction through each term therefore
+gives $C_i^*R_j v=0$ for $v\in G_n$.
+
+For $u,v\in G_n$, the identity for $C_j^*Uu$ gives
+\[
+ \langle Uu,T_LUv\rangle-\langle u,T_nv\rangle
+ =\gamma^{-1}\sum_{|i-j|\le2} w_iw_j\langle C_i u,R_jv\rangle .
+\]
+For each of the five offsets the sum of $|w_iw_j|$ is at most one
+by Cauchy--Schwarz. This proves \eqref{norm}, since $d\ge3$.
+\end{proof}
+
+\section{Joining two ground states}
+
+Write $P_i=P_i^{(0)}$. Restricting a ground state to two blocks gives
+an upper bound on $M_L$. For the reverse bound we join maximizers,
+then project away the singlet component at their common boundary.
+
+\begin{lemma}\label{join}
+For positive integers $p,q$,
+\[
+ -4b\le M_{p+q}-M_p-M_q\le b .
+\]
+\end{lemma}
+\begin{proof}
+Set $L=p+q$. The ground space lies in $G_p\otimes G_q$ since all
+internal singlet projections annihilate it. The crossing term $B_p$
+has norm $b$, giving the upper bound.
+
+Take a product $x$ of normalized maximizing vectors for the two
+compressed operators. We may rotate the second block so that
+$\|P_px\|^2\le d^{-2}$. Indeed, rotations preserve the two operators
+on that block. Averaging its first site's density matrix over
+$\mathrm{SU}(2)$ gives $I/d$ by irreducibility and trace one.
+The reduced density of either site of $\omega$ is also $I/d$,
+so the mean singlet probability is $d^{-2}$.
+With $Q$ the projection onto $G_L$ and $y=Qx$, the gap bound gives
+\[
+ 1-\|y\|^2\le\langle x,H_Lx\rangle/\gamma
+ \le 1/(d^2\gamma)\le 1/3 .
+\]
+
+To control the effect of the projection on the extensive operator,
+put $F(z)=\sum_i\|P_i z\|$. Starting from $z=x$, choose an index $j$
+maximizing $\|P_jz\|$ and replace $z$ by $z-P_jz$.
+Disjoint projections commute, so their terms cannot increase.
+The $j$th term vanishes. Each adjacent term grows by at most
+$\|P_jz\|/d$, since $C_i^*C_j=(\sigma/d)I$ for neighbors.
+Thus $F$ drops by at least $(1-2/d)\|P_jz\|$.
+The removed vectors $r=P_jz$ therefore satisfy
+\[
+ \sum_r\|r\|\le F(x)/(1-2/d)\le 1/(d-2)\le1 .
+\]
+The iterates converge, and the largest defect tends to zero.
+Their $Q$-projection stays equal to $y$, so their limit is $y$.
+In particular $x-y$ is the sum of the removed vectors.
+
+Put $T^0=T_L-B_p$ and $h=M_p+M_q$. Projecting $T^0x$
+onto the product ground space gives $hx$, hence $QT^0x=hy$.
+For each removal $r=P_jz$, $QB_i r=0$ for disjoint bonds by
+commutation and for $i=j$ by orthogonality. At most two terms remain,
+so $\|QT^0(x-y)\|\le2b$. It follows that
+\[
+ M_L\ge\frac{\langle y,T_L y\rangle}{\|y\|^2}
+ \ge h-b-2b/\|y\|\ge h-4b .\qedhere
+\]
+\end{proof}
+
+\section{The limiting spread}
+
+\begin{proof}[Proof of Theorem~\ref{main}]
+By Lemma~\ref{join}, $M_L+b$ is subadditive. Splitting into blocks
+of fixed length $k$ and a bounded remainder gives
+$\limsup M_L/L\le(M_k+b)/k$ for each $k$. The infimum over $k$
+bounds the limit inferior from below, so
+$\alpha=\lim M_L/L=\inf_k(M_k+b)/k$.
+Joining repeated blocks of length $k$ also gives
+$\alpha\ge(M_k-4b)/k$. Applying both estimates to $-T_L$ gives a
+limit $\beta=\lim m_L/L$ and
+\[
+ |M_k-k\alpha|,\ |m_k-k\beta|\le4b,\qquad
+ |\alpha|,\ |\beta|\le b .
+\]
+These bounds hold also at $k=0$. Lemma~\ref{insert} and the
+variational principle bound $|M'_L-M_{L-2}|$ and $|m'_L-m_{L-2}|$
+by $45b$. Thus \eqref{ends} gives the two errors at most
+$(45+4+4+2)b$ with $a_s(c)=\alpha-\beta$.
+
+The spread $M_L-m_L$ is the supremum of differences of expectations
+over pairs of unit ground vectors. It is a seminorm in $c$, hence so
+is its limit after division by $L$. To see definiteness, let $j$ be
+the largest index with $c_j\ne0$. Alternate $|s\rangle$ and
+$|j-s\rangle$. Each bond has weight $j>0$, so the product is a ground
+vector and only spin $j$ can contribute to its expectation of $B_i$.
+The spin-$j$ highest weight vector has a nonzero coefficient on
+$|s,j-s\rangle$. Indeed, in the basis $|s-k,j-s+k\rangle$,
+$0\le k\le2s-j$, annihilation by the total raising operator relates
+each consecutive pair of coefficients by a ratio of nonzero
+ladder factors. A zero first coefficient would force all to vanish.
+Swapping the sites preserves the projection. The expectation on each
+bond is therefore the same nonzero multiple of $c_j$. Comparison
+with the polarized state of expectation zero gives $a_s(c)>0$.
+
+\smallskip
+\noindent\textit{Spin one.} Take $c_1=1$. Then $m_L=0$ by positivity
+and polarization, so $a_1(1)=\alpha$.
+For $s=1$, $B_i$ projects onto the antisymmetric pair subspace, since the
+spin-one multiplet generated by the antisymmetric highest weight
+vector fills its three dimensions. Choose orthonormal $x,y,z$ with
+$\sqrt3\,\omega=x\otimes x+y\otimes y+z\otimes z$. For example take
+$x=(|1\rangle+|-1\rangle)/\sqrt2$,
+$y=\mathrm i(|1\rangle-|-1\rangle)/\sqrt2$ and $z=\mathrm i|0\rangle$.
+Repeat the three-site unit vector
+\[
+ \frac{x\otimes y-y\otimes x}{\sqrt2}\otimes z .
+\]
+Each word has unequal neighbors, hence is killed by all singlet
+projections. The dimer contributes one, and each bond touching $z$
+contributes $1/2$ since swapping its sites gives an orthogonal vector.
+Thus $M_{3k}\ge k+(2k-1)/2$, giving $a_1(1)\ge2/3$.
+Finally $M_4=3$ would require a maximizing vector antisymmetric
+under all adjacent swaps, hence in $\bigwedge^4\mathbb C^3=0$.
+Thus $a_1(1)\le(M_4+1)/4<1$.
+\end{proof}
+
+\begin{corollary}
+For $c=(1,\ldots,1)$ we have $1/2\le a_s(c)\le1$.
+In particular the open-chain fit for spin $3/2$
+\cite[(6.12)--(6.13), p.~35, Table~3, p.~36]{FN}
+has a bounded remainder. Every line $(\varepsilon,\delta)=t(u,v)$
+with $(u,v)\ne(0,0)$ in (6.12) has linear slope magnitudes with
+common rate $a_{3/2}(u,v)$, including the coordinate axes.
+\end{corollary}
+\begin{proof}
+Here $0\le T_L\le(L-1)I$ and $m_L=0$.
+For a lower bound alternate the basis vectors
+$|s\rangle,|s-1\rangle$. Each pair has weight $2s-1>0$, so it has
+no singlet component. In that weight space the symmetric combination
+is the spin-$2s$ vector obtained by lowering $|s,s\rangle$ once.
+The orthogonal antisymmetric combination has spin $2s-1$.
+Each bond thus contributes $1/2$, giving $a_s(c)\ge1/2$.
+
+For the general line apply Theorem~\ref{main} with $c=(u,v)$
+and parameter $t$.
+\end{proof}
+
+\begin{corollary}
+For any real perturbation $B=\sum_{j=0}^{2s}t_jP^{(j)}$ as in
+\cite[(6.4), p.~30]{FN}, the slopes have bounded remainders with
+common leading magnitude $a_s((t_j-t_{2s})_{1\le j<2s})$.
+They stay bounded exactly when $t_1=\cdots=t_{2s}$.
+\end{corollary}
+\begin{proof}
+Subtract $t_{2s}I$ on each bond, which leaves spacings unchanged.
+The extra perturbation sum $(t_0-t_{2s})H_L$ shifts both slopes
+by $-(t_0-t_{2s})\gamma$ by compression. Apply Theorem~\ref{main}.
+\end{proof}
+
+The derivatives here are taken at zero for each open chain.
+The periodic data and the expectation of vanishing spacing for
+fixed nonzero $\varepsilon$ in \cite[p.~33]{FN} concern different limits.
+
+\paragraph{Formal scope.}
+In Lean, the theorem
+\href{https://github.com/the-omega-institute/trureturing/blob/91d58bace206b1202c2ae5086b5218316b15a6b5/D5/S3/Quantum/SpinChains/FerydouniNachtergaeleLinearSlopes.lean#L708}{\texttt{FerydouniNachtergaeleLinearSlopes.result}}
+proves for spin one the dimension inequalities and existence of both slopes for
+$L\ge2$, and their signed limits with $1/2\le a_1(1)\le1$.
+The comparison and joining estimates, bounded remainders, sharper
+spin-one bounds and general perturbation results have written proofs.
+
+\paragraph{Small chains.}
+For $s=1$ and $3/2$ with all $c_j=1$, diagonalizing the two
+compressions in \eqref{ends} for $3\le L\le5$ gives the following
+slopes, rounded to three decimals. They agree with the open columns
+of \cite[Tables~2 and~3, pp.~33 and~36]{FN}.
+\begin{center}
+\begin{tabular}{crrrr}
+\toprule
+$L$ & $\mu_1^+$ & $\mu_1^-$ & $\mu_{3/2}^+$ & $\mu_{3/2}^-$\\
+\midrule
+3 & $-0.500$ & $1.500$ & $-0.667$ & $1.333$\\
+4 & $-1.158$ & $1.868$ & $-1.541$ & $1.878$\\
+5 & $-2.000$ & $2.587$ & $-2.401$ & $2.616$\\
+\bottomrule
+\end{tabular}
+\end{center}
+We used double precision, forming pair projections from the total
+spin Casimir and grouping eigenvalues within $10^{-8}$ of each
+target energy. The estimates above are independent of these data.
+
+\begin{thebibliography}{9}
+\bibitem{AK}
+B.~Aufgebauer and A.~Kl\"umper,
+\emph{Quantum spin chains of Temperley--Lieb type: periodic boundary
+conditions, spectral multiplicities and finite temperature},
+\href{https://arxiv.org/pdf/1003.1932v2}{arXiv:1003.1932v2} (2010).
+\bibitem{FN}
+R.~Ferydouni and B.~Nachtergaele,
+\emph{On the Spectrum of Some Temperley--Lieb Spin Chains},
+\href{https://arxiv.org/pdf/2609.38074v1}{arXiv:2609.38074v1} (2026).
+\end{thebibliography}
+
+\smallskip
+\noindent\small Copyright \copyright\ 2026 Haobo Ma and Wenlin Zhang.
+Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0).
+\end{document}
