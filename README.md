@@ -5,13 +5,15 @@
 We prove the conjecture of Ferydouni and Nachtergaele (arXiv:2609.38074v1, §6.2.1, p. 33, after (6.10)) on linear growth of both slope magnitudes for the open spin-one chain by comparing the first excited space with a shorter ground space. The right and left slopes are −aL + O(1) and aL + O(1), with 2/3 ≤ a < 1. We bound the remainder by controlling the cost of joining two ground states. For every spin s ≥ 1 the leading coefficient defines a norm on the perturbations supported on pair spins 1 through 2s−1.
 
 - PDF: [frozen public file](paper.pdf)
+- DOI: [https://doi.org/10.5281/zenodo.25432644](https://doi.org/10.5281/zenodo.25432644)
+- Concept DOI: [https://doi.org/10.5281/zenodo.25432643](https://doi.org/10.5281/zenodo.25432643)
 - License: CC-BY-4.0
 - Version: 1
 - Mathesis record: [ferydouni-nachtergaele-2026-open-spin-one-linear-slopes](https://mathesis-omega-research.apps.chrono-ai.fun/papers/ferydouni-nachtergaele-2026-open-spin-one-linear-slopes?version=1)
 
 ## How to cite
 
-Haobo Ma, Wenlin Zhang (2026). Proof of Ferydouni and Nachtergaele's linear slope conjecture for the open spin-one chain. Mathesis, version 1. https://mathesis-omega-research.apps.chrono-ai.fun/papers/ferydouni-nachtergaele-2026-open-spin-one-linear-slopes?version=1
+Haobo Ma, Wenlin Zhang (2026). Proof of Ferydouni and Nachtergaele's linear slope conjecture for the open spin-one chain. Mathesis, version 1. https://doi.org/10.5281/zenodo.25432644
 
 ## Statement progress
 
